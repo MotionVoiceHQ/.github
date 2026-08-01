@@ -36,7 +36,7 @@ Our architecture removes the barriers between human intent and system response. 
 
 ```mermaid
 mindmap
-  root((MotionVoice\nPlatform))
+  root ((Motion Voice))
     Real-Time Translation
       Converts Gestures to Speech
       Empowers Non-Verbal Communication
