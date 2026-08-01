@@ -125,7 +125,7 @@ We actively invite visionary developers, research partners, enterprise accessibi
 
 <br/>
 
-**[Email](mailto:motionvoice.hq@gmail.com) &nbsp;&nbsp; | &nbsp;&nbsp; [ LinkedIn](https://www.linkedin.com/company/motionvoicehq)**
+**[Email](mailto:motionvoice.hq@gmail.com) &nbsp;&nbsp; | &nbsp;&nbsp;  [LinkedIn](https://www.linkedin.com/company/motionvoicehq) &nbsp;&nbsp; | &nbsp;&nbsp; [Instagram](https://www.instagram.com/motionvoiceio)**
 
 <br/><br/>
 
